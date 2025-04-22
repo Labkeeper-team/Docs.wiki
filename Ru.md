@@ -21,7 +21,7 @@
 <tr>
 <td>
 <pre>
-p_e = [0.0480 # 0.0031, 0.096 # 0.0047, 0.1440 # 0.0065, 0.1920 # 0.0084, 0.24 # 0.0103, 0.2880 # 0.0122, 0.3360 # 0.0142, 0.3840 # 0.0162]
+p_e = 0.0480 # 0.0031
 
 c = 2.998 # 0.001
 c = c * 10 ^ 10
@@ -33,7 +33,7 @@ T_e = sqrt(p_e^2 * c^2 + m^2 * c^4) - m*c^2
 </td>
 <td>
 
-![image](https://github.com/user-attachments/assets/c6306ee5-8b78-4df6-bea6-62bf788cd1c8)
+![image](https://github.com/user-attachments/assets/1c0a1206-e8c3-40e6-b4ba-6a2cc1d2da86)
 
 </td>
 </tr>
