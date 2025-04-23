@@ -47,10 +47,6 @@ Result is ${c}
 
 </td>
 
-<td>
-
-</td>
-
 </tr>
 
 <tr>
