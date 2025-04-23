@@ -150,7 +150,7 @@ Or if we are lazy, we can just use simplified math renderer:
 Если переменная ```c``` задается выражением вида $c = f(a_1, a_2, a_3...) = f(\vec a)$ и переменные в выражении имеют погрешность $\sigma_{a_i}$, то итоговая погрешность $\sigma_c$ получается из формулы:
 
 $$
-\sigma_{c} = \sqrt{ \sum_{i = 1}^{n} (\frac{\partial f(\vec a)}{\partial a_i}(\vec a) )^2 \sigma_{a_i}^2 }
+\sigma_{c} = \sqrt{ \sum_{i = 1}^{n} (\frac{\partial f(\vec a)}{\partial a_i})^2 \sigma_{a_i}^2 }
 $$
 
 ## Массивы
