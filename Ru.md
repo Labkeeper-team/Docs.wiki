@@ -248,3 +248,7 @@ a = 1 // формально эквивалентно a = [1 # 0]
 ##### ```value(array:array, index:number)```
 
 ##### ```zeros(count:number)```
+
+#### Прочее
+
+##### ```least_squares(x:array, y:array, [x_name:string], [y_name:string])```
