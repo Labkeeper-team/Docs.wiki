@@ -18,25 +18,101 @@
 
 
 <table>
+
 <tr>
 <td>
+
+### Пример вычисления и вставки в markdown
+
 <pre>
-p_e = 0.0480 # 0.0031
+a = 10
+b = 2
 
-c = 2.998 # 0.001
-c = c * 10 ^ 10
-
-m = 0.5109 # 0.0001
-
-T_e = sqrt(p_e^2 * c^2 + m^2 * c^4) - m*c^2
+c = a ^ b
 </pre>
+
+<pre>
+# Calculating power
+
+Result is ${c}
+</pre>
+
+Запустить пример [здесь](https://labkeeper.io)
+
+</td>
+
+<td>
+
+![image](https://github.com/user-attachments/assets/1854c32f-2db9-4acd-8390-0f73991c5b21)
+
+</td>
+
+<td>
+
+</td>
+
+</tr>
+
+<tr>
+<td>
+
+### Пример с вычислением погрешности для сложной формулы
+
+<pre>
+a = 10 # 1
+b = 2 # 0.1
+
+c = a ^ b
+</pre>
+
+Запустить пример [здесь](https://labkeeper.io)
+
 </td>
 <td>
 
-![image](https://github.com/user-attachments/assets/1c0a1206-e8c3-40e6-b4ba-6a2cc1d2da86)
+![image](https://github.com/user-attachments/assets/60a03389-968b-4ef8-b52e-72d91e1d0784)
 
 </td>
 </tr>
+
+<tr>
+
+<td>
+
+### Примеры разнообразных механизмов отрисовки математики
+
+<pre>
+# Complex formulas with math $\int$
+
+We can use inline $\frac{1}{2}$ formulas.
+
+Also we can insert latex equations directly:
+</pre>
+
+<pre>
+a(x, y)U_{xx} + 2b(x, y)U_{xy} + c(x, y)U_{yy} = f(x, y, U, U_x, U_y)
+</pre>
+
+<pre>
+Or if we are lazy, we can just use simplified math renderer:
+</pre>
+
+<pre>
+1 / 2 * (1/3) ^ (3/2)
+</pre>
+
+Запустить пример [здесь](https://labkeeper.io)
+
+</td>
+
+<td>
+
+![image](https://github.com/user-attachments/assets/4bf96536-2b97-44d6-aa16-3812368408c0)
+
+</td>
+
+</tr>
+
 </table>
 
 ## Документация к вычислительному языку
