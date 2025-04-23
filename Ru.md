@@ -43,7 +43,7 @@ Result is ${c}
 
 <td>
 
-<img src="https://github.com/user-attachments/assets/1854c32f-2db9-4acd-8390-0f73991c5b21" width="500"/>
+<img src="https://github.com/user-attachments/assets/1854c32f-2db9-4acd-8390-0f73991c5b21" width="1000"/>
 
 </td>
 
@@ -70,7 +70,7 @@ c = a ^ b
 </td>
 <td>
 
-<img src="https://github.com/user-attachments/assets/60a03389-968b-4ef8-b52e-72d91e1d0784" width="500"/>
+<img src="https://github.com/user-attachments/assets/60a03389-968b-4ef8-b52e-72d91e1d0784" width="1000"/>
 
 </td>
 </tr>
@@ -107,7 +107,7 @@ Or if we are lazy, we can just use simplified math renderer:
 
 <td>
 
-<img src="https://github.com/user-attachments/assets/4bf96536-2b97-44d6-aa16-3812368408c0" width="500"/>
+<img src="https://github.com/user-attachments/assets/4bf96536-2b97-44d6-aa16-3812368408c0" width="1000"/>
 
 </td>
 
