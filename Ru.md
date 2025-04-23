@@ -196,6 +196,7 @@ a = 1 // формально эквивалентно a = [1 # 0]
 ### Примитивные функции
 
 Это непрерывные функции, для которых поддерживается вычисление сложной погрешности в выражении.
+Ниже представлен их список:
 
 * Все виды синуса: ```sin```, ```sinh```, ```arcsin```, ```asin```, ```asinh```, ```arcsinh```
 * Все виды косинуса: ```cos```, ```cosh```, ```arccos```, ```acos```, ```acosh```, ```arccosh```
@@ -208,3 +209,34 @@ a = 1 // формально эквивалентно a = [1 # 0]
 * Степень: ```pow```
 * Модуль: ```abs```
 
+### Специальные функции
+
+#### Ввод/вывод
+
+##### ```load_csv(name:string, [separator:string])```
+
+##### ```save_csv(file_name:string, variable1:array, variable2:array...)```
+
+#### Прорисовка
+
+##### ```plot([title:string], [x_name:string], [y_name:string], x_i:array, y_i:array, [name_i:string], [type_i:string], [color_i:string])```
+
+##### ```table([name_i:string], value_i:array)```
+
+#### Математика
+
+##### ```min(value:array)```
+
+##### ```max(value:array)```
+
+##### ```sum(value1:array, value2:array...)```
+
+#### Массивы
+
+##### ```range([start:number], end:number, [step:number])```
+
+##### ```slice(array:array, from:number, to:number)```
+
+##### ```value(array:array, index:number)```
+
+##### ```zeros(count:number)```
