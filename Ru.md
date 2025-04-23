@@ -103,7 +103,7 @@ Or if we are lazy, we can just use simplified math renderer:
 
 <td>
 
-![image](https://github.com/user-attachments/assets/4bf96536-2b97-44d6-aa16-3812368408c0")
+![image](https://github.com/user-attachments/assets/4bf96536-2b97-44d6-aa16-3812368408c0)
 
 </td>
 
